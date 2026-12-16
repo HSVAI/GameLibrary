@@ -4,6 +4,7 @@
 
 ## 수록 게임
 
+- [몬스터 유저 · 토끼런](https://hsvai.github.io/MonsterUserWeb/)
 - [Axis Dive](https://hsvai.github.io/AxisDive/)
 - [Ghost Shift](https://hsvai.github.io/GhostShift/)
 - [Bounce Lab](https://hsvai.github.io/BounceLab/)
